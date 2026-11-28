@@ -24,8 +24,8 @@ function Solucion() {
                         ¿Por qué hablar de Soluciones y no solo de Servicios?
                       </h2>
                     <p className="font-body-md text-body-md text-white/90 max-w-3xl leading-relaxed">
-                      <strong className="text-white font-semibold">SERVICIOS</strong> = Lo que Ingeniería IoT sabe hacer (diseño MEP, código, instalación física). <br className="hidden sm:inline"/>
-                      <strong className="text-tertiary-fixed font-semibold">SOLUCIONES</strong> = El dolor específico que tu edificio, tus finanzas y tus usuarios necesitan resolver con urgencia.
+                      <strong className="text-white font-semibold">Las Soluciones son tus necesidades más importantes a ser resueltas.</strong> <br className="hidden sm:inline"/>
+                      <strong className="text-tertiary-fixed font-semibold">El Servicio es lo que sabemos hacer para ayudarte</strong>
                     </p>
                   </div>
                 </div>
@@ -119,7 +119,7 @@ function Solucion() {
                     </li>
                     <li className="flex items-center gap-2 font-body-sm text-[13px] text-on-surface">
                       <span className="material-symbols-outlined text-[18px] text-tertiary-container" data-icon="check_circle">check_circle</span>
-                      <span>Datos listos para certificación LEED &amp; EDGE</span>
+                      <span>Datos listos</span>
                     </li>
                   </ul>
                   
