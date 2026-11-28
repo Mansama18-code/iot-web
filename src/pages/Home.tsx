@@ -147,7 +147,7 @@ function Home() {
                             Inspección, validación, puesta en marcha y correcciones.
                         </p>
                         </div>
-                        <div className="mt-6 pt-3 border-t border-gray-100 text-[11px] text-brand-grayMuted font-medium">Fase 4 • Ajustes</div>
+                        <div className="mt-6 pt-3 border-t border-gray-100 text-[11px] text-brand-grayMuted font-medium">Fase 6 • Ajustes</div>
                     </div>
 
                     {/* <!-- Step 7 --> */}
@@ -164,7 +164,7 @@ function Home() {
                             Documentación o acta final de entrega y cierre, capacitaciones, garantía y plan de mantenimiento.
                         </p>
                         </div>
-                        <div className="mt-6 pt-3 border-t border-gray-100 text-[11px] text-brand-grayMuted font-medium">Fase 4 • Cierre</div>
+                        <div className="mt-6 pt-3 border-t border-gray-100 text-[11px] text-brand-grayMuted font-medium">Fase 7 • Cierre</div>
                     </div>
                             
                     </div>
