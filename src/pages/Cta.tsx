@@ -17,7 +17,7 @@ function Cta() {
                                 ¿Tienes un proyecto de ingeniería, <span className="text-brand-accentOrange">automatización o digitalización?</span>
                         </h2>
                         <p className="text-sm sm:text-base text-gray-200 font-light leading-relaxed">
-                            Permite que nuestro equipo evalúe tus requerimientos de MEP, BMS o IoT para maximizar la eficiencia operacional y el valor de tus instalaciones.
+                            Nuestro equipo evaluará tus requerimientos y necesidades.
                         </p>
                     </div>
                     <div className="flex flex-wrap sm:flex-nowrap items-center gap-4 flex-shrink-0">
