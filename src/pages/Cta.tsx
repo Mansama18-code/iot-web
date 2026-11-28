@@ -10,9 +10,7 @@ function Cta() {
             <div className="max-w-7xl mx-auto px-6 relative z-10">
                 <div className="flex flex-col lg:flex-row items-center justify-between gap-8">
                     <div className="max-w-2xl">
-                        <span className="text-xs uppercase font-semibold text-brand-bluePrimary tracking-wider block mb-2">
-                            Consultoría &amp; Ingeniería en Panamá
-                        </span>
+                    
                         <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight mb-3">
                                 ¿Tienes un proyecto de ingeniería, <span className="text-brand-accentOrange">automatización o digitalización?</span>
                         </h2>
